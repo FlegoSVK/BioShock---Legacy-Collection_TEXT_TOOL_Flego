@@ -2,8 +2,6 @@
 
 Lokalizačný nástroj na extrakciu, deduplikáciu, aktualizáciu a spätné zabalenie herných textov pre **BioShock: Legacy Collection / BioShock Remastered** (Unreal Engine 2.5 / DX11).
 
-> **Poznámka k názvu `.exe` súboru:** Windows neumožňuje znak `:` v názvoch súborov, preto je nástroj zostavený ako `BioShock - Legacy Collection_TEXT_TOOL_Flego.exe`.
-
 ## Hlavné funkcie
 
 - **1. spustenie (Extrakcia):** Automaticky nájde nainštalovanú hru na ľubovoľnom disku (Steam, Epic Games, GOG, Windows registre alebo dialóg výberu priečinka), rozbalí binárne archívy `ContentBaked\pc\Localized<jazyk>*.lbf`, doplní herné texty z `ConfigINI.IBF` (vrátane noviniek z aktualizácie *Legacy Edition* z decembra 2026: denníky a noviny v `NarrativeCollectible`, ďalej `Quests`, `Weapons`, `Bindings`, `Bathysphere`, `Spawning`), rekonštruuje aj 67 chýbajúcich balíkov z `Maps\*.bsm` a predvolených tried (`ShockAI`, `ShockAIClasses`, `Gui_MAIN`, `Gen_Containers`, `VengeanceShared`, `Transient`, `Gen_Signs`, `Prefabs` atď.) a pridá titulky komentárov režiséra z `BinkMovies\*_<JAZYK>.srt`. Všetky texty spojí, odstráni duplicity a uloží do `ORIGINAL.TXT` a `PREKLAD.TXT` (UTF-8).
